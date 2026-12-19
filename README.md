@@ -36,9 +36,9 @@ Do not install an APK that someone sends you in a chat.
 
 ## Support
 
-Telegram channel: https://t.me/KaelixOfficial
-Telegram group: https://t.me/KaelixCommunity
+- Telegram channel: https://t.me/KaelixOfficial
+- Telegram group: https://t.me/KaelixCommunity
 
 ## License
 
-Copyright (c) 2026 Kaelix Owner. All Rights Reserved. See the LICENSE file in this repository.
+Copyright (c) 2026 Kaelix Owner. All Rights Reserved. See [LICENSE.md](LICENSE.md).
